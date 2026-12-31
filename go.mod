@@ -1,8 +1,6 @@
 module github.com/garethjevans/pr-controller
 
-go 1.22.0
-
-toolchain go1.22.2
+go 1.25.0
 
 require (
 	github.com/jenkins-x/go-scm v1.14.35
@@ -49,7 +47,7 @@ require (
 	golang.org/x/oauth2 v0.19.0 // indirect
 	golang.org/x/sys v0.18.0 // indirect
 	golang.org/x/term v0.18.0 // indirect
-	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	golang.org/x/time v0.3.0 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
